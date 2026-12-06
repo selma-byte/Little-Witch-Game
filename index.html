@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Little Hexie</title>
+<title>Little Witch</title>
 <link href="https://fonts.googleapis.com/css2?family=UnifrakturCook:wght@700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
 <style>
 :root{color-scheme:dark;--bg:#07040d;--ink:#e9dcff;--mag:#ff2bd6;--grn:#39ff88;--cy:#27e8ff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
@@ -19,7 +19,7 @@ p{max-width:800px;margin:0;font-size:14px;line-height:1.6;color:#b9a6e0}
 </style>
 </head>
 <body>
-<h1>Little Hexie</h1>
+<h1>Little Witch</h1>
 <canvas id="c" width="800" height="448" tabindex="0"></canvas>
 <div class="pad">
 <button id="bl" aria-label="Move left">◀</button>
@@ -202,7 +202,7 @@ function draw(){
  ctx.fillStyle='#ff2bd6';ctx.textAlign='right';ctx.fillText('♥'.repeat(Math.max(0,lives)),VW-14,26);ctx.textAlign='left';
  ctx.fillStyle='#2c1850';ctx.fillRect(VW/2-100,14,200,6);
  ctx.fillStyle='#27e8ff';ctx.fillRect(VW/2-100,14,200*Math.min(1,P.x/FLAGX),6);
- if(state==='title')overlay('LITTLE HEXIE','A little witch walks through the moonlit graveyard.','Press Enter or tap to start','#ff2bd6');
+ if(state==='title')overlay('LITTLE WITCH','A little witch walks through the moonlit graveyard.','Press Enter or tap to start','#ff2bd6');
  if(state==='over')overlay('POOF!','The spell fizzled. Score: '+score,'Press Enter or tap to retry','#ff2b5e');
  if(state==='win')overlay('SPELL COMPLETE','Score: '+score+'   Gems: '+coins+'   Time: '+(final/60).toFixed(1)+' s','Press Enter or tap to play again','#27e8ff');
 }

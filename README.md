@@ -1,8 +1,8 @@
-# Little Hexie
+# Little Witch
 
 A small platformer game about a witch walking through a graveyard at night.
 
-![Little Hexie gameplay](screenshot.png)
+![Little Witch gameplay](screenshot.png)
 
 ## Play
 
